@@ -23,8 +23,38 @@ if (timer == "1") :
             # root.destroy()
             print("It's over !")
             root.destroy()
-            
-    root = Tk()
-    root.bind("<KeyRelease>", keyPressed)
-    root.mainloop()
+if (timer == "2") :
+    start_time = time.time()  
+    
+    score=0
+    def keyPressed(event):
+        keysym=event.keysym
+        #print(event.keysym, event.keysym==' ')
+        if keysym == "space":
+            global score
+        score = score + 1
+        print(score)
+        if (time.time() - start_time) >= 10 :
+            # root.destroy()
+            print("It's over !")
+            root.destroy()
+if (timer == "3") :
+    start_time = time.time()  
+    
+    score=0
+    def keyPressed(event):
+        keysym=event.keysym
+        #print(event.keysym, event.keysym==' ')
+        if keysym == "space":
+            global score
+        score = score + 1
+        print(score)
+        if (time.time() - start_time) >= 15 :
+            # root.destroy()
+            print("It's over !")
+            root.destroy()    
+
+root = Tk()
+root.bind("<KeyRelease>", keyPressed)
+root.mainloop()
     
