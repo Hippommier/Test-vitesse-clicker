@@ -20,6 +20,7 @@ while True:
     if(choice == "1"):
         print("ok start program")
         playing = True
+        playprog()
         #mtn il faut "activer" le play
         break
     elif (choice =="2"):
