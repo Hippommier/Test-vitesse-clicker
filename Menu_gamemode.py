@@ -1,4 +1,4 @@
-
+from clickerfast import game
 def playprog() :
     jeu = ""
     choicetwo = ""
@@ -17,6 +17,8 @@ while True:
         print("Fast Clicker : be ready ! ")
         fast = True
         jeu = fast
+        game()
+        
         break
     elif (choicetwo =="2"):
         print("Random Letter : Good luck !")

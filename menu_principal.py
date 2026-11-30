@@ -2,6 +2,7 @@ from test_module import testFunction
 from fastClicker import gameClicker
 from Menu_gamemode import playprog
 
+
 #on cree un menu principale avec "play et exit"
 playing = False
 choice = ""
