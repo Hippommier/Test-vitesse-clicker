@@ -1,4 +1,6 @@
 from clickerfast import game
+from RandomClicker import randomclickergame
+
 def playprog() :
     jeu = ""
     choicetwo = ""
@@ -24,6 +26,8 @@ while True:
         print("Random Letter : Good luck !")
         random = True
         jeu = random
+        randomclickergame()
+        
         break
     else:
         print("invalid option. please try again!")
